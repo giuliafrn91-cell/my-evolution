@@ -1,0 +1,9 @@
+{
+  "name": "MY EVOLUTION",
+  "short_name": "MY EVOLUTION",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#263d32",
+  "description": "Il tuo percorso personale di forma fisica e benessere."
+}
