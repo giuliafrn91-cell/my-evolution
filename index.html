@@ -3,157 +3,103 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="theme-color" content="#263d32">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
-<meta name="apple-mobile-web-app-title" content="MY EVOLUTION">
-<link rel="manifest" href="manifest.webmanifest">
-<link rel="apple-touch-icon" href="icon-192.png">
+<meta name="theme-color" content="#294b3b">
 <title>MY EVOLUTION</title>
 <style>
-:root{--forest:#263d32;--forest2:#385546;--sage:#a9b79e;--cream:#f4f0e7;--paper:#fffdf8;--clay:#b97858;--ink:#28342c;--muted:#788078;--line:#e7e2d7;--gold:#c7a96b}
-*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;padding-bottom:88px}
-header{background:var(--forest);color:#fff;padding:22px 20px 20px;border-radius:0 0 25px 25px}
-.top{display:flex;justify-content:space-between;align-items:center}.brand{font-family:Georgia,serif;font-size:22px;letter-spacing:1.2px}.tag{font-size:10px;letter-spacing:1.5px;color:#d4d8cb;margin-top:4px}
-.date{font-size:12px;color:#d4d8cb}.hero{padding:27px 0 8px}.eyebrow{font-size:10px;letter-spacing:1.7px;color:#c5cfbd;text-transform:uppercase}.hero h1{font:normal 30px/1.12 Georgia,serif;margin:9px 0}.hero p{font-size:13px;color:#e0e5dc;line-height:1.5;margin:0;max-width:290px}
-main{max-width:720px;margin:auto;padding:18px 16px}.section-title{font:normal 22px Georgia,serif;margin:7px 0 12px}.sub{color:var(--muted);font-size:12px;line-height:1.45}
-.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.card{background:var(--paper);border:1px solid var(--line);border-radius:17px;padding:15px;margin-bottom:12px;box-shadow:0 2px 9px #263d3208}.card h3{font-size:14px;margin:0 0 7px}.metric{font:normal 26px Georgia,serif;color:var(--forest)}.tiny{font-size:11px;color:var(--muted)}
-.pill{display:inline-block;background:#e8eee5;color:var(--forest2);font-size:10px;padding:5px 9px;border-radius:20px;margin:3px 3px 0 0}
-.progress{height:7px;background:#e9e6dd;border-radius:9px;overflow:hidden;margin:9px 0}.progress span{display:block;height:100%;background:var(--forest2);border-radius:9px;width:0}
-button,.btn{border:0;border-radius:12px;background:var(--forest);color:white;padding:11px 14px;font-size:12px;font-weight:600;cursor:pointer}
-button.secondary{background:#e8eee5;color:var(--forest)}button.ghost{background:transparent;color:var(--forest);border:1px solid var(--line)}
-input,select,textarea{width:100%;padding:11px;border:1px solid var(--line);border-radius:10px;background:#fffefa;color:var(--ink);font:14px inherit;margin:5px 0 10px}
-label{font-size:11px;color:var(--muted);display:block;margin-top:5px}
-.row{display:flex;gap:8px;align-items:center}.row>*{flex:1}.tabs{position:fixed;bottom:0;left:0;right:0;background:#fffdf8f2;backdrop-filter:blur(14px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:9px 3px calc(9px + env(safe-area-inset-bottom));z-index:5}
-.tab{background:none;color:var(--muted);padding:5px 2px;font-size:10px;display:flex;flex-direction:column;align-items:center;gap:4px;flex:1}.tab span{font-size:18px}.tab.active{color:var(--forest);font-weight:800}
-.view{display:none}.view.active{display:block}.listitem{display:flex;justify-content:space-between;gap:10px;padding:11px 0;border-bottom:1px solid var(--line);font-size:12px}.listitem:last-child{border:0}
-.check{display:flex;align-items:center;gap:9px;font-size:12px;padding:8px 0}.check input{width:auto;margin:0;accent-color:var(--forest)}
-.notice{background:#edf1e9;border-radius:13px;padding:12px;font-size:11px;line-height:1.5;color:#465748;margin:10px 0}
-.foodline{display:grid;grid-template-columns:1fr auto;gap:8px;border-bottom:1px solid var(--line);padding:9px 0;font-size:12px}
-.smallbtn{padding:7px 9px;font-size:10px}
-footer{text-align:center;color:#92988f;font-size:10px;padding:20px}
-@media(min-width:650px){main{padding:25px}.hero h1{font-size:36px}.grid{gap:14px}}
+:root{--forest:#294b3b;--sage:#82977e;--cream:#f5f1e8;--paper:#fffdf8;--terra:#bd765b;--ink:#26342c;--muted:#758078;--line:#e6e1d7;--shadow:0 8px 26px #26342c12}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.45}
+header{background:var(--forest);color:#fff;padding:22px 18px 26px;border-radius:0 0 25px 25px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px}.brand{font-size:12px;letter-spacing:3px;opacity:.8}.date{font-size:12px;opacity:.8}
+h1{font-family:Georgia,serif;font-size:30px;font-weight:500;margin:15px 0 4px}header p{margin:0;color:#e3e9e1;font-size:14px}
+main{max-width:760px;margin:auto;padding:16px 14px 100px}.section{display:none}.section.active{display:block}
+h2{font:500 24px Georgia,serif;margin:8px 2px 14px;color:var(--forest)}h3{font-size:16px;margin:0 0 8px;color:var(--forest)}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px;margin:12px 0;box-shadow:var(--shadow)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.muted{color:var(--muted);font-size:13px}.small{font-size:12px;color:var(--muted)}
+.pill{display:inline-block;background:#e8eee6;color:var(--forest);border-radius:30px;padding:5px 10px;font-size:12px;font-weight:600}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.metric{background:#f1f3ed;border-radius:14px;padding:12px}.metric strong{display:block;font:500 22px Georgia,serif;color:var(--forest)}
+button{border:0;border-radius:12px;background:var(--forest);color:white;padding:11px 14px;font-weight:600;font-size:14px;cursor:pointer}
+button.secondary{background:#e8eee6;color:var(--forest)}button.ghost{background:transparent;color:var(--forest);border:1px solid var(--line)}
+input,select,textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fffdf8;color:var(--ink);font:inherit;margin:5px 0 10px}
+label{font-size:13px;font-weight:600;color:var(--forest)}.field{margin:10px 0}
+.progress{height:9px;background:#e7e5dc;border-radius:20px;overflow:hidden;margin:8px 0}.progress span{display:block;height:100%;background:var(--sage);border-radius:20px}
+.nav{position:fixed;bottom:0;left:0;right:0;background:#fffdf8f2;backdrop-filter:blur(12px);border-top:1px solid var(--line);display:flex;justify-content:space-around;padding:8px 4px calc(8px + env(safe-area-inset-bottom));z-index:5}
+.nav button{background:transparent;color:var(--muted);padding:7px 4px;min-width:0;flex:1;font-size:11px;font-weight:600}
+.nav button.active{color:var(--forest)}.nav span{display:block;font-size:19px;margin-bottom:2px}
+.check{display:flex;align-items:flex-start;gap:9px;margin:9px 0;font-size:14px}.check input{width:auto;margin:3px 0;accent-color:var(--forest)}
+ul{padding-left:20px;margin:8px 0}li{margin:5px 0}.meal{border-left:3px solid var(--sage);padding:7px 10px;margin:8px 0;background:#f8f7f1;border-radius:0 10px 10px 0}
+.notice{background:#f7eee7;border-radius:12px;padding:12px;font-size:13px;color:#754d3d}
+footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
+@media(min-width:650px){main{padding-top:22px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
 </style>
 </head>
 <body>
-<header>
- <div class="top"><div><div class="brand">MY EVOLUTION <span style="color:#c7b994">✳</span></div><div class="tag">YOUR BODY · YOUR STRENGTH · YOUR EVOLUTION</div></div><div class="date" id="today"></div></div>
- <div class="hero"><div class="eyebrow">Il tuo percorso comincia oggi</div><h1>Diventa la tua<br>versione più forte.</h1><p>Piccoli passi, costanza e cura di te. Non perfezione: evoluzione.</p></div>
-</header>
+<header><div class="top"><div class="brand">MY EVOLUTION</div><div class="date" id="todayDate"></div></div><h1>Un passo alla volta.</h1><p>La tua evoluzione, costruita con costanza e gentilezza.</p></header>
 <main>
-<section class="view active" id="home">
- <div class="section-title">La tua giornata</div><p class="sub" id="greeting">Un passo alla volta.</p>
- <div class="grid">
-  <div class="card"><div class="tiny">MOVIMENTO</div><div class="metric" id="workoutCount">0</div><div class="tiny">sessioni registrate</div></div>
-  <div class="card"><div class="tiny">ENERGIA</div><div class="metric" id="kcalHome">0</div><div class="tiny">kcal annotate oggi</div></div>
- </div>
- <div class="card"><h3>Focus di oggi</h3><div id="dailyFocus" class="sub">Scegli un'attività e prenditi cura di te.</div><div class="progress"><span id="dayProgress"></span></div><div class="tiny" id="dayProgressText">0 di 3 abitudini completate</div>
-  <label class="check"><input type="checkbox" class="habit" data-h="move"> Ho fatto movimento</label>
-  <label class="check"><input type="checkbox" class="habit" data-h="plants"> Ho mangiato frutta o verdura</label>
-  <label class="check"><input type="checkbox" class="habit" data-h="recovery"> Mi sono dedicata al recupero</label>
- </div>
- <div class="section-title">Il tuo percorso</div>
- <div class="card"><div class="row"><div><div class="tiny">PROGRAMMA</div><h3 style="margin-top:5px">12 settimane · Body Evolution</h3></div><span class="pill">Inizio</span></div><p class="sub">Costruisci forza, migliora la resistenza e lavora sulla composizione corporea con gradualità.</p><div class="progress"><span id="weekProgress"></span></div><div class="tiny" id="weekText">Settimana 1 di 12 · Definisci la tua data di inizio in Profilo</div></div>
- <div class="notice">Il risultato non si misura da una singola giornata. Conta la continuità, insieme al riposo e a un'alimentazione adeguata.</div>
+<section id="oggi" class="section active">
+<h2>La tua giornata</h2>
+<div class="card"><div class="row"><div><div class="small">IL TUO OBIETTIVO</div><h3 style="margin:3px 0">Più forza, energia e libertà</h3></div><span class="pill">Partenza lunedì 4 gennaio</span></div>
+<p class="muted">Diminuire gradualmente la massa grassa, mantenere e sviluppare muscolo e prepararti alle uscite in montagna.</p>
+<div class="grid"><div class="metric"><span class="small">Ultimo peso</span><strong>73,3 kg</strong><span class="small">rilevato il 1 gennaio 2027</span></div><div class="metric"><span class="small">Obiettivo indicativo</span><strong>65 kg</strong><span class="small">senza fretta né rigidità</span></div></div></div>
+<div class="card"><h3>Check-in: come ti senti?</h3>
+<div class="field"><label for="energy">Energia di oggi</label><select id="energy"><option value="">Seleziona</option><option>Molto bassa</option><option>Bassa</option><option>Discreta</option><option>Buona</option><option>Ottima</option></select></div>
+<div class="field"><label for="mood">Umore</label><select id="mood"><option value="">Seleziona</option><option>Ho bisogno di calma</option><option>Così così</option><option>Sereno</option><option>Carico</option></select></div>
+<button onclick="saveCheckin()">Salva check-in</button> <span id="checkSaved" class="small"></span></div>
+<div class="card"><div class="row"><h3>Le piccole priorità</h3><span class="small" id="habitCount">0/4</span></div>
+<label class="check"><input type="checkbox" class="habit"> Fare pause attive e muovermi durante la giornata</label>
+<label class="check"><input type="checkbox" class="habit"> Inserire verdura e frutta nei pasti</label>
+<label class="check"><input type="checkbox" class="habit"> Bere regolarmente, secondo sete e attività</label>
+<label class="check"><input type="checkbox" class="habit"> Dedicare 5–10 minuti a me: respiro, mobilità o lettura</label></div>
+<div class="card"><div class="row"><h3>Idratazione</h3><span><strong id="waterCount">0</strong> / 8 bicchieri</span></div><div class="progress"><span id="waterBar" style="width:0%"></span></div><div class="row"><button class="secondary" onclick="changeWater(-1)">−</button><button onclick="changeWater(1)">+ Aggiungi un bicchiere</button></div><p class="small">Obiettivo orientativo: adatta la quantità a sete, clima, attività e indicazioni sanitarie.</p></div>
+<div class="card"><h3>Idee per i pasti</h3>
+<div class="meal"><b>Colazione</b><br>Una fonte proteica + cereali o pane + frutta.</div><div class="meal"><b>Pranzo</b><br>Verdure + cereali o pane + legumi, pesce o altra proteina + olio EVO.</div><div class="meal"><b>Spuntino</b><br>Frutta e frutta secca, oppure yogurt se gradito.</div><div class="meal"><b>Cena</b><br>Proteine + verdure + una quota di carboidrati, in base a fame e attività.</div><p class="small">Sono idee flessibili: pizza, dolci e pasti conviviali possono far parte del percorso.</p></div>
 </section>
-<section class="view" id="training">
- <div class="section-title">Body & Training</div><p class="sub">Registra gli allenamenti e osserva la tua progressione.</p>
- <div class="card"><h3>Registra una sessione</h3>
-  <label>Attività</label><select id="activity"><option>Palestra – Forza</option><option>Palestra – Total body</option><option>Camminata</option><option>Trekking / Montagna</option><option>Cardio</option><option>Mobilità / Yoga</option><option>Altro</option></select>
-  <div class="row"><div><label>Durata (minuti)</label><input id="duration" type="number" min="1" placeholder="es. 60"></div><div><label>Dislivello (m, se outdoor)</label><input id="elevation" type="number" min="0" placeholder="es. 650"></div></div>
-  <label>Note / esercizi / sensazioni</label><textarea id="trainingNote" rows="2" placeholder="Es. leg press 3×10, energia buona..."></textarea>
-  <button onclick="addWorkout()">Salva allenamento</button>
- </div>
- <div class="card"><h3>Le tue sessioni</h3><div id="workoutList" class="sub">Ancora nessuna sessione registrata.</div></div>
- <div class="notice">Suggerimento: aumenta gradualmente carichi o volume, mantenendo una tecnica corretta. Se compare dolore insolito, interrompi l'esercizio e valuta il recupero.</div>
+<section id="allenamento" class="section"><h2>Allenamento</h2>
+<div class="card"><h3>Settimana 1 · Da lunedì 4 gennaio</h3><p>Iniziamo con pochi carichi e senza fretta. Nei primi giorni scegli attività aerobiche a basso impatto, a intensità facile: devi riuscire a parlare senza ansimare.</p><ul><li><b>Lunedì:</b> cyclette 15–20 minuti + 5 minuti di mobilità dolce.</li><li><b>Martedì:</b> riposo oppure passeggiata tranquilla 15–20 minuti su terreno pianeggiante.</li><li><b>Mercoledì:</b> cyclette o camminata pianeggiante 20–25 minuti.</li><li><b>Giovedì:</b> riposo e mobilità dolce 5–10 minuti.</li><li><b>Venerdì:</b> 20–25 minuti di cyclette, oppure nuoto tranquillo se ti piace.</li><li><b>Weekend:</b> passeggiata piacevole e facile; niente obbligo di uscita in montagna nella prima settimana.</li></ul><span class="pill">Obiettivo: riprendere confidenza</span><p class="small">La cyclette è la prima scelta a basso impatto. Ellittica solo se comoda per le articolazioni. Non serve aumentare se senti stanchezza o fastidio.</p></div><div class="card"><h3>Dalla settimana 2 · Forza graduale</h3><p>Se la prima settimana è andata bene, inseriamo 2 sedute leggere di forza (A e B), lasciando giorni di recupero tra loro. La terza seduta si valuta più avanti, in base a energia, recupero e risposta delle articolazioni.</p></div>
+<div class="card"><h3>Sessione A · Gambe, glutei e core</h3><ul><li>Leg press — 2 × 12</li><li>Hip thrust — 2 × 12</li><li>Leg curl — 2 × 12</li><li>Abductor machine — 2 × 15</li><li>Calf raise — 2 × 15</li><li>Dead bug — 2 × 10</li></ul><p class="small">Questa scheda non è prevista nella prima settimana: la introdurremo dalla seconda, se ti sentirai pronta. Carico moderato, tecnica controllata e 2–3 ripetizioni ancora possibili a fine serie.</p></div>
+<div class="card"><h3>Sessione B · Schiena, spalle, braccia e core</h3><ul><li>Lat machine — 2 × 12</li><li>Chest press — 2 × 12</li><li>Rematore alla macchina — 2 × 12</li><li>Alzate laterali — 2 × 12</li><li>Curl bicipiti + push down tricipiti — 2 × 12 ciascuno</li><li>Bird dog — 2 × 10</li></ul></div>
+<div class="card"><h3>Sessione C · Total body (da introdurre)</h3><ul><li>Goblet squat o leg press leggera — 2 × 10</li><li>Hip hinge leggero — 2 × 10</li><li>Chest press — 2 × 12</li><li>Lat machine — 2 × 12</li><li>Step-up basso — 2 × 8 per lato</li><li>Plank — 2 × 20–30 secondi</li></ul><p class="small">Non è prevista nelle prime settimane: la valuteremo dopo aver consolidato le prime due sedute.</p></div>
+<div class="card"><h3>Cardio e montagna</h3><p>Se ti va e recuperi bene, 15–20 minuti a intensità moderata al termine della palestra: tapis roulant, cyclette o ellittica. Una sola uscita in montagna a settimana, con durata e dislivello adeguati alla forma del momento.</p><p class="notice">Interrompi in caso di dolore, capogiro o affaticamento insolito. Il programma va adattato alla tua condizione e alle indicazioni di un professionista quando necessario.</p></div>
+<div class="card"><h3>Registra una seduta</h3><label for="workoutType">Attività</label><select id="workoutType"><option>Forza A</option><option>Forza B</option><option>Forza C</option><option>Cardio</option><option>Montagna</option><option>Mobilità / recupero</option><option>Camminata</option></select><label for="workoutDuration">Durata (minuti)</label><input id="workoutDuration" type="number" min="0" placeholder="es. 60"><label for="workoutNotes">Note facoltative</label><textarea id="workoutNotes" rows="2" placeholder="Energia, carichi, sensazioni..."></textarea><button onclick="logWorkout()">Registra attività</button><div id="workoutLog" class="small" style="margin-top:10px"></div></div>
 </section>
-<section class="view" id="nutrition">
- <div class="section-title">Nutrition</div><p class="sub">Un diario semplice per conoscere meglio ciò che mangi, senza giudizi.</p>
- <div class="card"><h3>Il diario di oggi</h3><div class="grid">
-  <div><div class="tiny">CALORIE</div><div class="metric" id="kcalTotal">0</div></div>
-  <div><div class="tiny">PROTEINE</div><div class="metric" id="proteinTotal">0 g</div></div>
-  <div><div class="tiny">CARBOIDRATI</div><div class="metric" id="carbTotal">0 g</div></div>
-  <div><div class="tiny">GRASSI</div><div class="metric" id="fatTotal">0 g</div></div>
- </div><p class="tiny">I totali sono calcolati dagli alimenti che inserisci.</p></div>
- <div class="card"><h3>Aggiungi un alimento</h3>
-  <label>Alimento / pasto</label><input id="foodName" placeholder="es. pane integrale, yogurt, ceci...">
-  <div class="row"><div><label>Quantità kcal</label><input id="foodKcal" type="number" min="0" placeholder="kcal"></div><div><label>Proteine (g)</label><input id="foodProtein" type="number" min="0" placeholder="g"></div></div>
-  <div class="row"><div><label>Carboidrati (g)</label><input id="foodCarb" type="number" min="0" placeholder="g"></div><div><label>Grassi (g)</label><input id="foodFat" type="number" min="0" placeholder="g"></div></div>
-  <button onclick="addFood()">Aggiungi al diario</button>
-  <p class="tiny">Usa i valori dell'etichetta o una banca dati affidabile; indica sempre la quantità effettiva.</p>
- </div>
- <div class="card"><h3>Alimenti registrati</h3><div id="foodList" class="sub">Il diario è vuoto.</div></div>
- <div class="notice">Le calorie e i macronutrienti sono stime, non prescrizioni. Per definire un obiettivo energetico sensato serviranno i tuoi dati e il livello di attività. Eviteremo restrizioni aggressive e daremo priorità a proteine adeguate, fibre, varietà e recupero.</div>
+<section id="alimentazione" class="section"><h2>Alimentazione</h2>
+<div class="card"><h3>La direzione nutrizionale</h3><p>Un modello mediterraneo, ricco di fibre e vario, con proteine distribuite nei pasti. Nessun alimento è vietato e non serve compensare dopo un pasto più abbondante.</p><div class="grid"><div class="metric"><span class="small">Stima energetica iniziale</span><strong>~1.750</strong><span class="small">kcal/die, da verificare</span></div><div class="metric"><span class="small">Proteine indicative</span><strong>~115 g</strong><span class="small">non è un obbligo</span></div></div><p class="small">Stime provvisorie, non prescrizioni. Rivalutiamo dopo alcune settimane considerando andamento, fame, energia, recupero e attività. Per un piano clinico personalizzato rivolgiti a un/una dietista o nutrizionista.</p></div>
+<div class="card"><h3>Componi il piatto</h3><ul><li>½ piatto: verdure varie</li><li>¼ piatto: proteine (legumi, pesce, uova, latticini o carne)</li><li>¼ piatto: cereali, pane, patate o altri carboidrati</li><li>Completa con olio extravergine d'oliva e, se vuoi, frutta.</li></ul></div>
+<div class="card"><h3>Spunti semplici</h3><div class="meal"><b>Colazione:</b> porridge con bevanda di soia, frutta e frutta secca; oppure pane, ricotta e frutta.</div><div class="meal"><b>Pranzo:</b> farro con ceci, verdure di stagione e olio EVO.</div><div class="meal"><b>Spuntino:</b> frutta e mandorle; oppure yogurt e frutta.</div><div class="meal"><b>Cena:</b> salmone, patate e verdure; oppure zuppa di legumi e pane.</div></div>
+<div class="card"><h3>Diario libero dei pasti</h3><label for="mealName">Pasto</label><select id="mealName"><option>Colazione</option><option>Spuntino</option><option>Pranzo</option><option>Merenda</option><option>Cena</option><option>Altro</option></select><label for="mealText">Cosa hai mangiato?</label><textarea id="mealText" rows="2" placeholder="Descrivi il pasto, senza giudizio..."></textarea><button onclick="logMeal()">Salva pasto</button><div id="mealLog" class="small" style="margin-top:10px"></div></div>
 </section>
-<section class="view" id="care">
- <div class="section-title">Beauty & Recovery</div><p class="sub">Piccoli rituali sostenibili: cura della pelle, mobilità e riposo.</p>
- <div class="card"><h3>Routine settimanale</h3>
-  <label class="check"><input type="checkbox" class="carecheck" data-c="morning"> Mattina: detersione delicata, idratante e protezione solare</label>
-  <label class="check"><input type="checkbox" class="carecheck" data-c="evening"> Sera: detersione e idratazione</label>
-  <label class="check"><input type="checkbox" class="carecheck" data-c="mobility"> 10 minuti di mobilità o stretching</label>
-  <label class="check"><input type="checkbox" class="carecheck" data-c="body"> Idratazione del corpo dopo la doccia</label>
-  <label class="check"><input type="checkbox" class="carecheck" data-c="mask"> Maschera viso delicata, se adatta alla pelle</label>
- </div>
- <div class="card"><h3>Il tuo promemoria</h3><p class="sub">La costanza vale più dei trattamenti intensivi. Evita esfoliazioni e fanghi troppo frequenti o prodotti irritanti; scegli i trattamenti in base alla tua pelle e sospendili se causano irritazione.</p></div>
+<section id="benessere" class="section"><h2>Benessere</h2><div class="card"><h3>La routine gentile</h3><label class="check"><input type="checkbox"> 5 minuti di respirazione o meditazione</label><label class="check"><input type="checkbox"> Mobilità dolce per anche, schiena e caviglie</label><label class="check"><input type="checkbox"> Una pausa all'aria aperta</label><label class="check"><input type="checkbox"> Preparare il necessario per dormire bene</label></div>
+<div class="card"><h3>Recupero</h3><ul><li>Defaticamento leggero e mobilità senza forzare.</li><li>Pasti regolari e adeguati, soprattutto dopo attività lunghe.</li><li>Sonno e riposo sono parte dell'allenamento.</li><li>Non inseguire il dolore muscolare: non misura la qualità della seduta.</li></ul></div>
+<div class="card"><h3>Una nota per te</h3><textarea id="wellnessNote" rows="4" placeholder="Come stai? Cosa ti ha fatto stare bene oggi?"></textarea><button onclick="saveNote()">Salva nota</button></div></section>
+<section id="progressi" class="section"><h2>I tuoi progressi</h2>
+<div class="card"><h3>Storico del peso</h3><div class="grid"><div class="metric"><span class="small">Peso riferito in precedenza</span><strong>71,5 kg</strong><span class="small">data non specificata</span></div><div class="metric"><span class="small">Ultima pesata</span><strong>73,3 kg</strong><span class="small">1 gennaio 2027</span></div></div><p class="small">Non confrontiamo questi due valori come se fossero misurazioni ravvicinate: avevi riferito che non ti pesavi da un po'. Useremo il 73,3 kg come nuovo punto di partenza monitorato.</p></div>
+<div class="card"><h3>Misure iniziali · 28 dicembre 2026</h3><div class="grid three"><div class="metric"><span class="small">Vita</span><strong>83 cm</strong></div><div class="metric"><span class="small">Addome</span><strong>91 cm</strong></div><div class="metric"><span class="small">Fianchi</span><strong>107 cm</strong></div><div class="metric"><span class="small">Coscia</span><strong>64 cm</strong></div><div class="metric"><span class="small">Braccio</span><strong>32 cm</strong></div></div><p class="small">Ripeti le misure ogni 2–4 settimane, negli stessi punti e condizioni. Il peso può oscillare per molti motivi: guardiamo le tendenze, non il singolo dato.</p></div>
+<div class="card"><h3>Aggiungi una rilevazione</h3><label for="measureDate">Data</label><input id="measureDate" type="date"><div class="grid"><div><label for="weight">Peso (kg)</label><input id="weight" type="number" step="0.1" placeholder="73.3"></div><div><label for="waist">Vita (cm)</label><input id="waist" type="number" step="0.1"></div><div><label for="abdomen">Addome (cm)</label><input id="abdomen" type="number" step="0.1"></div><div><label for="hips">Fianchi (cm)</label><input id="hips" type="number" step="0.1"></div><div><label for="thigh">Coscia (cm)</label><input id="thigh" type="number" step="0.1"></div><div><label for="arm">Braccio (cm)</label><input id="arm" type="number" step="0.1"></div></div><button onclick="saveMeasures()">Salva rilevazione</button><div id="measureLog" class="small" style="margin-top:10px"></div></div>
+<div class="card"><h3>Storico delle rilevazioni</h3><div id="history" class="small">Ancora nessuna rilevazione aggiuntiva.</div></div>
+<div class="card"><h3>I tuoi dati</h3><p class="small">I dati inseriti sono salvati nella memoria locale di questo browser/dispositivo, non vengono inviati automaticamente a GitHub o a un cloud. Se cancelli i dati del browser o cambi dispositivo potresti perderli: esporta periodicamente una copia. Evita di inserire informazioni che non vuoi conservare sul dispositivo.</p><button onclick="exportData()">Esporta i miei dati (JSON)</button></div>
 </section>
-<section class="view" id="progress">
- <div class="section-title">My Evolution</div><p class="sub">Misura i progressi nel tempo, non il valore di una singola giornata.</p>
- <div class="card"><h3>Il tuo profilo</h3>
-  <div class="row"><div><label>Età</label><input id="age" type="number" placeholder="anni"></div><div><label>Altezza (cm)</label><input id="height" type="number" placeholder="cm"></div></div>
-  <div class="row"><div><label>Peso iniziale (kg)</label><input id="startWeight" type="number" step=".1" placeholder="kg"></div><div><label>Peso attuale (kg)</label><input id="currentWeight" type="number" step=".1" placeholder="kg"></div></div>
-  <div class="row"><div><label>Circonferenza vita (cm)</label><input id="waist" type="number" step=".1" placeholder="cm"></div><div><label>Circonferenza fianchi (cm)</label><input id="hips" type="number" step=".1" placeholder="cm"></div></div>
-  <label>Data di inizio percorso</label><input id="startDate" type="date">
-  <button onclick="saveProfile()">Salva profilo</button>
- </div>
- <div class="card"><h3>Check-in</h3><p class="sub">Puoi aggiornare peso e misure ogni 2–4 settimane, nelle stesse condizioni. Le foto sono facoltative e restano sul tuo dispositivo se le aggiungerai in futuro.</p><div id="profileSummary" class="sub">Completa il profilo per iniziare a monitorare il percorso.</div></div>
- <div class="card"><h3>Esporta i tuoi dati</h3><p class="sub">Scarica una copia dei tuoi dati personali per conservarla.</p><button class="secondary" onclick="exportData()">Esporta dati</button> <button class="ghost" onclick="resetData()">Azzera dati</button></div>
-</section>
-<footer>MY EVOLUTION · Un percorso gentile, concreto e sostenibile.</footer>
+<footer>MY EVOLUTION · Costanza, non perfezione.</footer>
 </main>
-<nav class="tabs">
- <button class="tab active" data-tab="home"><span>⌂</span>Home</button>
- <button class="tab" data-tab="training"><span>◈</span>Training</button>
- <button class="tab" data-tab="nutrition"><span>♧</span>Nutrition</button>
- <button class="tab" data-tab="care"><span>✧</span>Care</button>
- <button class="tab" data-tab="progress"><span>↗</span>Progressi</button>
-</nav>
+<nav class="nav"><button class="active" data-tab="oggi" onclick="showTab('oggi',this)"><span>☀️</span>Oggi</button><button data-tab="allenamento" onclick="showTab('allenamento',this)"><span>🏋️</span>Allenamento</button><button data-tab="alimentazione" onclick="showTab('alimentazione',this)"><span>🥑</span>Cibo</button><button data-tab="benessere" onclick="showTab('benessere',this)"><span>🌿</span>Benessere</button><button data-tab="progressi" onclick="showTab('progressi',this)"><span>📈</span>Progressi</button></nav>
 <script>
-const KEY='myEvolution_v1';
-let data=JSON.parse(localStorage.getItem(KEY)||'{}');
-data.workouts=data.workouts||[];data.foods=data.foods||[];data.habits=data.habits||{};data.care=data.care||{};
-function save(){localStorage.setItem(KEY,JSON.stringify(data));render()}
-function todayKey(){return new Date().toISOString().slice(0,10)}
-function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
-document.getElementById('today').textContent=new Date().toLocaleDateString('it-IT',{weekday:'short',day:'numeric',month:'short'});
-document.querySelectorAll('.tab').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('.tab').forEach(x=>x.classList.toggle('active',x===b));document.querySelectorAll('.view').forEach(v=>v.classList.toggle('active',v.id===b.dataset.tab));window.scrollTo(0,0)}));
-document.querySelectorAll('.habit').forEach(x=>x.addEventListener('change',()=>{data.habits[todayKey()]={...(data.habits[todayKey()]||{}),[x.dataset.h]:x.checked};save()}));
-document.querySelectorAll('.carecheck').forEach(x=>x.addEventListener('change',()=>{data.care[todayKey()]={...(data.care[todayKey()]||{}),[x.dataset.c]:x.checked};save()}));
-function addWorkout(){let duration=+document.getElementById('duration').value;if(!duration){alert('Inserisci la durata della sessione.');return}data.workouts.unshift({date:todayKey(),type:document.getElementById('activity').value,duration,elevation:+document.getElementById('elevation').value||0,note:document.getElementById('trainingNote').value});['duration','elevation','trainingNote'].forEach(id=>document.getElementById(id).value='');save()}
-function addFood(){let name=document.getElementById('foodName').value.trim();if(!name){alert('Inserisci il nome dell’alimento.');return}data.foods.push({date:todayKey(),name,kcal:+document.getElementById('foodKcal').value||0,p:+document.getElementById('foodProtein').value||0,c:+document.getElementById('foodCarb').value||0,f:+document.getElementById('foodFat').value||0});['foodName','foodKcal','foodProtein','foodCarb','foodFat'].forEach(id=>document.getElementById(id).value='');save()}
-function saveProfile(){data.profile={};['age','height','startWeight','currentWeight','waist','hips','startDate'].forEach(id=>data.profile[id]=document.getElementById(id).value);save();alert('Profilo salvato su questo dispositivo.')}
-function exportData(){let blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-evolution-dati.json';a.click();URL.revokeObjectURL(a.href)}
-function resetData(){if(confirm('Vuoi davvero cancellare tutti i dati salvati su questo dispositivo?')){localStorage.removeItem(KEY);data={workouts:[],foods:[],habits:{},care:{}};save();location.reload()}}
-function render(){
-let todays=data.foods.filter(x=>x.date===todayKey()),sum=k=>todays.reduce((a,x)=>a+(+x[k]||0),0);
-document.getElementById('workoutCount').textContent=data.workouts.length;
-document.getElementById('kcalHome').textContent=Math.round(sum('kcal'));
-document.getElementById('kcalTotal').textContent=Math.round(sum('kcal'));
-document.getElementById('proteinTotal').textContent=Math.round(sum('p'))+' g';
-document.getElementById('carbTotal').textContent=Math.round(sum('c'))+' g';
-document.getElementById('fatTotal').textContent=Math.round(sum('f'))+' g';
-let habits=data.habits[todayKey()]||{},done=['move','plants','recovery'].filter(k=>habits[k]).length;
-document.querySelectorAll('.habit').forEach(x=>x.checked=!!habits[x.dataset.h]);
-document.getElementById('dayProgress').style.width=(done/3*100)+'%';document.getElementById('dayProgressText').textContent=done+' di 3 abitudini completate';
-let p=data.profile||{};['age','height','startWeight','currentWeight','waist','hips','startDate'].forEach(id=>{let el=document.getElementById(id);if(el&&p[id]!==undefined)el.value=p[id]});
-let week=1;if(p.startDate){let diff=Math.max(0,Math.floor((new Date(todayKey())-new Date(p.startDate+'T00:00:00'))/604800000));week=Math.min(12,diff+1)}
-document.getElementById('weekProgress').style.width=(week/12*100)+'%';document.getElementById('weekText').textContent='Settimana '+week+' di 12'+(p.startDate?' · Percorso iniziato il '+new Date(p.startDate+'T00:00:00').toLocaleDateString('it-IT'):' · Definisci la data di inizio in Progressi');
-document.getElementById('workoutList').innerHTML=data.workouts.length?data.workouts.slice(0,12).map(w=>`<div class="listitem"><div><b>${esc(w.type)}</b><div class="tiny">${new Date(w.date+'T00:00:00').toLocaleDateString('it-IT')} · ${w.duration} min ${w.elevation?'· '+w.elevation+' m D+':''}</div>${w.note?'<div class="tiny">'+esc(w.note)+'</div>':''}</div></div>`).join(''):'Ancora nessuna sessione registrata.';
-document.getElementById('foodList').innerHTML=todays.length?todays.map((f,i)=>`<div class="foodline"><div><b>${esc(f.name)}</b><div class="tiny">${f.p}g P · ${f.c}g C · ${f.f}g G</div></div><div>${f.kcal} kcal <button class="ghost smallbtn" onclick="removeFood(${data.foods.indexOf(f)})">×</button></div></div>`).join(''):'Il diario è vuoto.';
-document.getElementById('profileSummary').textContent=p.currentWeight?'Peso attuale: '+p.currentWeight+' kg · Altezza: '+(p.height||'—')+' cm · Vita: '+(p.waist||'—')+' cm · Fianchi: '+(p.hips||'—')+' cm':'Completa il profilo per iniziare a monitorare il percorso.';
-let care=data.care[todayKey()]||{};document.querySelectorAll('.carecheck').forEach(x=>x.checked=!!care[x.dataset.c]);
-}
-function removeFood(i){data.foods.splice(i,1);save()}
-render();
-if('serviceWorker' in navigator && location.protocol.startsWith('http')) navigator.serviceWorker.register('./sw.js').catch(()=>{});
+const KEY='myEvolutionDataV3';
+let data={water:0,checkins:[],workouts:[],meals:[],measures:[{date:'2027-01-01',weight:'73.3'}],notes:[]};
+try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved)data={...data,...saved}}catch(e){}
+const $=id=>document.getElementById(id);
+function persist(){localStorage.setItem(KEY,JSON.stringify(data))}
+function showTab(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b===btn));window.scrollTo({top:0,behavior:'smooth'})}
+$('todayDate').textContent=new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
+$('measureDate').value=new Date().toISOString().slice(0,10);
+function updateWater(){$('waterCount').textContent=data.water;$('waterBar').style.width=Math.min(100,data.water/8*100)+'%'}
+function changeWater(n){data.water=Math.max(0,Math.min(20,data.water+n));persist();updateWater()}
+function updateHabits(){const boxes=[...document.querySelectorAll('.habit')];$('habitCount').textContent=boxes.filter(x=>x.checked).length+'/'+boxes.length}
+document.querySelectorAll('.habit').forEach(x=>x.addEventListener('change',updateHabits));
+function saveCheckin(){data.checkins.push({date:new Date().toISOString(),energy:$('energy').value,mood:$('mood').value});persist();$('checkSaved').textContent='Salvato ✓'}
+function logWorkout(){const item={date:new Date().toLocaleDateString('it-IT'),type:$('workoutType').value,minutes:$('workoutDuration').value,notes:$('workoutNotes').value};data.workouts.push(item);persist();$('workoutLog').textContent='Ultima attività: '+item.type+' · '+(item.minutes||'—')+' min';$('workoutDuration').value='';$('workoutNotes').value=''}
+function logMeal(){if(!$('mealText').value.trim())return;data.meals.push({date:new Date().toLocaleDateString('it-IT'),type:$('mealName').value,text:$('mealText').value});persist();$('mealLog').textContent='Pasto salvato ✓';$('mealText').value=''}
+function saveNote(){if(!$('wellnessNote').value.trim())return;data.notes.push({date:new Date().toLocaleDateString('it-IT'),text:$('wellnessNote').value});persist();$('wellnessNote').value='';$('wellnessNote').placeholder='Nota salvata. Puoi scriverne un’altra.'}
+function saveMeasures(){const fields=['weight','waist','abdomen','hips','thigh','arm'];const item={date:$('measureDate').value};fields.forEach(f=>item[f]=$(f).value);if(fields.every(f=>!item[f]))return;data.measures.push(item);persist();renderHistory();$('measureLog').textContent='Rilevazione salvata ✓';fields.forEach(f=>$(f).value='')}
+function renderHistory(){const el=$('history');if(!data.measures.length){el.textContent='Ancora nessuna rilevazione aggiuntiva.';return}el.innerHTML=data.measures.slice().reverse().map(m=>`<div style="padding:8px 0;border-bottom:1px solid #e6e1d7"><b>${m.date||''}</b><br>${['weight','waist','abdomen','hips','thigh','arm'].filter(k=>m[k]).map(k=>({weight:'Peso',waist:'Vita',abdomen:'Addome',hips:'Fianchi',thigh:'Coscia',arm:'Braccio'}[k])+': '+m[k]+(k==='weight'?' kg':' cm')).join(' · ')}</div>`).join('')}
+function exportData(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-evolution-dati.json';a.click();URL.revokeObjectURL(a.href)}
+updateWater();renderHistory();
 </script>
 </body></html>
