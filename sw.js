@@ -1,5 +1,4 @@
-
-const CACHE = 'my-evolution-v2';
+const CACHE = 'my-evolution-v3';
 const ASSETS = [
   './',
   './index.html',
