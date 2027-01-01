@@ -30,6 +30,18 @@ ul{padding-left:20px;margin:8px 0}li{margin:5px 0}.meal{border-left:3px solid va
 .notice{background:#f7eee7;border-radius:12px;padding:12px;font-size:13px;color:#754d3d}
 footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 @media(min-width:650px){main{padding-top:22px}.grid.three{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+.shopping-list{list-style:none;padding:0;margin:8px 0}
+.shopping-list li{display:flex;align-items:flex-start;gap:10px;padding:8px 0;border-bottom:1px solid var(--line);font-size:14px}
+.shopping-list input{width:18px;height:18px;accent-color:var(--forest);margin-top:2px;flex-shrink:0}
+.shopping-list label{flex:1}
+.shopping-list input:checked+label{text-decoration:line-through;color:var(--muted)}
+.day-menu{border:1px solid var(--line);border-radius:14px;padding:13px;margin:10px 0;background:#fffefa}
+.day-menu h4{margin:0 0 8px;color:var(--forest);font-size:15px}
+.day-menu p{margin:7px 0;font-size:14px}
+.day-menu b{color:var(--forest)}
+.menu-note{background:#f1eee5;border-radius:12px;padding:12px;font-size:13px;color:var(--muted)}
+
 </style>
 </head>
 <body>
@@ -65,6 +77,54 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 <div class="card"><h3>La direzione nutrizionale</h3><p>Un modello mediterraneo, ricco di fibre e vario, con proteine distribuite nei pasti. Nessun alimento è vietato e non serve compensare dopo un pasto più abbondante.</p><div class="grid"><div class="metric"><span class="small">Stima energetica iniziale</span><strong>~1.750</strong><span class="small">kcal/die, da verificare</span></div><div class="metric"><span class="small">Proteine indicative</span><strong>~115 g</strong><span class="small">non è un obbligo</span></div></div><p class="small">Stime provvisorie, non prescrizioni. Rivalutiamo dopo alcune settimane considerando andamento, fame, energia, recupero e attività. Per un piano clinico personalizzato rivolgiti a un/una dietista o nutrizionista.</p></div>
 <div class="card"><h3>Componi il piatto</h3><ul><li>½ piatto: verdure varie</li><li>¼ piatto: proteine (legumi, pesce, uova, latticini o carne)</li><li>¼ piatto: cereali, pane, patate o altri carboidrati</li><li>Completa con olio extravergine d'oliva e, se vuoi, frutta.</li></ul></div>
 <div class="card"><h3>Spunti semplici</h3><div class="meal"><b>Colazione:</b> porridge con bevanda di soia, frutta e frutta secca; oppure pane, ricotta e frutta.</div><div class="meal"><b>Pranzo:</b> farro con ceci, verdure di stagione e olio EVO.</div><div class="meal"><b>Spuntino:</b> frutta e mandorle; oppure yogurt e frutta.</div><div class="meal"><b>Cena:</b> salmone, patate e verdure; oppure zuppa di legumi e pane.</div></div>
+
+<div class="card">
+<h3>Menu settimanale · 4–10 gennaio</h3>
+<p class="small">Prima settimana di ripartenza: pasti completi e flessibili, con quantità indicative per una persona. Cereali, pasta e riso sono pesati a crudo; carne e pesce al netto degli scarti; legumi già cotti e sgocciolati.</p>
+<div class="day-menu"><h4>Lunedì</h4>
+<p><b>Colazione</b> — Pane 80 g, 1 uovo (circa 60 g), salmone affumicato 40 g, avocado 40 g e qualche pomodorino.</p>
+<p><b>Pranzo</b> — Pasta 80 g con zucchine 200 g, ceci cotti 100 g e olio EVO 10 g.</p>
+<p><b>Spuntino</b> — Yogurt bianco 170 g e 1 kiwi.</p>
+<p><b>Cena</b> — Merluzzo 150 g, patate 250 g, carote e finocchi 200 g, olio EVO 10 g.</p></div>
+<div class="day-menu"><h4>Martedì</h4>
+<p><b>Colazione</b> — Pancake con 1 uovo, farina d'avena 40 g, bevanda di soia 60 ml; pera 150 g e crema di mandorle 10 g.</p>
+<p><b>Pranzo</b> — Riso 80 g con pollo 120 g, zucchine e carote 200 g, olio EVO 10 g.</p>
+<p><b>Spuntino</b> — 1 frutto e mandorle 15 g.</p>
+<p><b>Cena</b> — Dhal di lenticchie rosse (lenticchie secche 70 g) con spinaci 150 g, riso basmati 50 g e olio EVO 5 g.</p></div>
+<div class="day-menu"><h4>Mercoledì</h4>
+<p><b>Colazione</b> — Porridge con fiocchi d'avena 50 g, bevanda di soia 200 ml, banana 100 g e noci 10 g.</p>
+<p><b>Pranzo</b> — Farro 80 g con tonno al naturale sgocciolato 100 g, verdure grigliate 200 g e olio EVO 10 g.</p>
+<p><b>Spuntino</b> — Yogurt 170 g e frutta di stagione.</p>
+<p><b>Cena</b> — Frittata al forno con 2 uova e spinaci 150 g, pane 60 g e insalata/finocchi 150 g.</p></div>
+<div class="day-menu"><h4>Giovedì</h4>
+<p><b>Colazione</b> — Pane 80 g con crema 100% mandorle 15 g e banana 100 g; bevanda di soia 150 ml.</p>
+<p><b>Pranzo</b> — Cous cous 80 g con ceci cotti 120 g, zucca o carote 200 g, feta 30 g e olio EVO 5 g.</p>
+<p><b>Spuntino</b> — 1 kiwi e noci 15 g.</p>
+<p><b>Cena</b> — Orata o branzino 160 g, patate 200 g e broccoli 200 g, olio EVO 10 g.</p></div>
+<div class="day-menu"><h4>Venerdì</h4>
+<p><b>Colazione</b> — Pane 80 g, bresaola 50 g, avocado 40 g e qualche pomodorino.</p>
+<p><b>Pranzo</b> — Pasta 80 g con crema di broccoli 180 g e ricotta 60 g, olio EVO 5 g.</p>
+<p><b>Spuntino</b> — Yogurt 170 g e 1 frutto.</p>
+<p><b>Cena</b> — Tacchino 140 g, riso 60 g e verdure saltate 200 g, olio EVO 10 g.</p></div>
+<div class="day-menu"><h4>Sabato</h4>
+<p><b>Colazione</b> — Pancake con farina d'avena 40 g, 1 uovo e bevanda di soia 60 ml; mela 150 g e crema di mandorle 10 g.</p>
+<p><b>Pranzo</b> — Insalata tiepida di patate 250 g, fagioli cannellini cotti 120 g, tonno sgocciolato 80 g e verdure 150 g, olio EVO 10 g.</p>
+<p><b>Spuntino</b> — Frutta e cioccolato fondente 15 g.</p>
+<p><b>Cena</b> — Pizza (circa 250–300 g) con mozzarella e verdure, oppure una pizza scelta liberamente: goditela senza compensazioni.</p></div>
+<div class="day-menu"><h4>Domenica</h4>
+<p><b>Colazione</b> — Pane fatto in casa 80 g, 2 uova strapazzate e frutta 150 g.</p>
+<p><b>Pranzo</b> — Risotto 80 g con zucca 200 g e parmigiano 15 g; contorno di verdure.</p>
+<p><b>Spuntino</b> — Yogurt 170 g oppure frutta e frutta secca 15 g.</p>
+<p><b>Cena</b> — Zuppa di legumi (ceci/fagioli cotti 150 g) con verdure 200 g e pane 60 g, olio EVO 10 g.</p></div>
+<div class="menu-note">Le quantità sono un punto di partenza, non un esame da superare: puoi scambiare i giorni, aumentare se hai fame o attività più intensa e inserire dolci o pasti conviviali. Se un pasto cambia, non devi recuperare o compensare.</div>
+</div>
+<div class="card">
+<div class="row"><h3>Lista della spesa</h3><span class="pill" id="shoppingProgress">0 acquistati</span></div>
+<p class="small">Lista orientativa per una persona, costruita sul menu qui sopra. Spunta ciò che hai già in casa o hai messo nel carrello.</p>
+<div id="shoppingList"></div>
+<button class="secondary" onclick="resetShopping()">Azzera spunte</button>
+</div>
+
 <div class="card"><h3>Diario libero dei pasti</h3><label for="mealName">Pasto</label><select id="mealName"><option>Colazione</option><option>Spuntino</option><option>Pranzo</option><option>Merenda</option><option>Cena</option><option>Altro</option></select><label for="mealText">Cosa hai mangiato?</label><textarea id="mealText" rows="2" placeholder="Descrivi il pasto, senza giudizio..."></textarea><button onclick="logMeal()">Salva pasto</button><div id="mealLog" class="small" style="margin-top:10px"></div></div>
 </section>
 <section id="benessere" class="section"><h2>Benessere</h2><div class="card"><h3>La routine gentile</h3><label class="check"><input type="checkbox"> 5 minuti di respirazione o meditazione</label><label class="check"><input type="checkbox"> Mobilità dolce per anche, schiena e caviglie</label><label class="check"><input type="checkbox"> Una pausa all'aria aperta</label><label class="check"><input type="checkbox"> Preparare il necessario per dormire bene</label></div>
@@ -82,13 +142,29 @@ footer{text-align:center;color:var(--muted);font-size:11px;padding:18px}
 <nav class="nav"><button class="active" data-tab="oggi" onclick="showTab('oggi',this)"><span>☀️</span>Oggi</button><button data-tab="allenamento" onclick="showTab('allenamento',this)"><span>🏋️</span>Allenamento</button><button data-tab="alimentazione" onclick="showTab('alimentazione',this)"><span>🥑</span>Cibo</button><button data-tab="benessere" onclick="showTab('benessere',this)"><span>🌿</span>Benessere</button><button data-tab="progressi" onclick="showTab('progressi',this)"><span>📈</span>Progressi</button></nav>
 <script>
 const KEY='myEvolutionDataV3';
-let data={water:0,checkins:[],workouts:[],meals:[],measures:[{date:'2027-01-01',weight:'73.3'}],notes:[]};
+let data={water:0,checkins:[],workouts:[],meals:[],measures:[{date:'2027-01-01',weight:'73.3'}],notes:[],shoppingChecks:[]};
 try{const saved=JSON.parse(localStorage.getItem(KEY)||'null');if(saved)data={...data,...saved}}catch(e){}
 const $=id=>document.getElementById(id);
 function persist(){localStorage.setItem(KEY,JSON.stringify(data))}
 function showTab(id,btn){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b===btn));window.scrollTo({top:0,behavior:'smooth'})}
 $('todayDate').textContent=new Date().toLocaleDateString('it-IT',{weekday:'long',day:'numeric',month:'long',year:'numeric'});
 $('measureDate').value=new Date().toISOString().slice(0,10);
+
+const shoppingGroups=[
+{title:'Frutta e verdura',items:['Zucchine 400 g','Carote 400 g','Finocchi 2 piccoli','Patate 700 g','Spinaci 300 g','Broccoli 1 grande (circa 380 g)','Zucca 400 g','Verdure miste / da grigliare 550 g','Insalata o verdure da contorno 300 g','Avocado 1 piccolo','Pomodorini 1 confezione piccola','Banane 2','Pere 1','Mele 1','Kiwi 2','Altra frutta di stagione 4 porzioni']},
+{title:'Pesce, carne, uova e latticini',items:['Salmone affumicato 40 g','Merluzzo 150 g','Pollo 120 g','Tonno al naturale 2 confezioni (circa 180 g sgocciolati)','Orata o branzino 160 g','Bresaola 50 g','Tacchino 140 g','Uova 7','Yogurt bianco 3 vasetti da 170 g','Feta 30 g','Ricotta 60 g','Mozzarella per pizza 1']},
+{title:'Legumi e cereali',items:['Ceci cotti 220 g sgocciolati','Lenticchie rosse secche 70 g','Cannellini cotti 120 g sgocciolati','Altri legumi cotti per zuppa 150 g sgocciolati','Pasta 160 g','Riso / basmati 270 g','Farro 80 g','Cous cous 80 g','Fiocchi o farina d’avena 130 g','Pane 400–500 g (anche fatto in casa)','Impasto o base per pizza 1']},
+{title:'Dispensa e condimenti',items:['Bevanda di soia 1 litro','Crema 100% mandorle','Mandorle 15 g','Noci 25 g','Cioccolato fondente 1 tavoletta','Parmigiano 15 g','Olio extravergine d’oliva','Spezie per dhal (curry, curcuma, cumino)','Sale, pepe e aromi a piacere']}
+];
+function renderShopping(){
+ const root=$('shoppingList'); if(!root)return;
+ let count=0,total=0;
+ root.innerHTML=shoppingGroups.map((g,gi)=>`<div style="margin-top:12px"><h4 style="color:var(--forest);margin:0 0 5px">${g.title}</h4><ul class="shopping-list">${g.items.map((item,ii)=>{const key=gi+'-'+ii;const checked=(data.shoppingChecks||[]).includes(key);if(checked)count++;total++;return `<li><input type="checkbox" id="shop-${key}" ${checked?'checked':''} onchange="toggleShopping('${key}',this.checked)"><label for="shop-${key}">${item}</label></li>`}).join('')}</ul></div>`).join('');
+ $('shoppingProgress').textContent=count+' / '+total+' acquistati';
+}
+function toggleShopping(key,checked){data.shoppingChecks=data.shoppingChecks||[];data.shoppingChecks=data.shoppingChecks.filter(x=>x!==key);if(checked)data.shoppingChecks.push(key);persist();renderShopping()}
+function resetShopping(){data.shoppingChecks=[];persist();renderShopping()}
+
 function updateWater(){$('waterCount').textContent=data.water;$('waterBar').style.width=Math.min(100,data.water/8*100)+'%'}
 function changeWater(n){data.water=Math.max(0,Math.min(20,data.water+n));persist();updateWater()}
 function updateHabits(){const boxes=[...document.querySelectorAll('.habit')];$('habitCount').textContent=boxes.filter(x=>x.checked).length+'/'+boxes.length}
@@ -100,6 +176,6 @@ function saveNote(){if(!$('wellnessNote').value.trim())return;data.notes.push({d
 function saveMeasures(){const fields=['weight','waist','abdomen','hips','thigh','arm'];const item={date:$('measureDate').value};fields.forEach(f=>item[f]=$(f).value);if(fields.every(f=>!item[f]))return;data.measures.push(item);persist();renderHistory();$('measureLog').textContent='Rilevazione salvata ✓';fields.forEach(f=>$(f).value='')}
 function renderHistory(){const el=$('history');if(!data.measures.length){el.textContent='Ancora nessuna rilevazione aggiuntiva.';return}el.innerHTML=data.measures.slice().reverse().map(m=>`<div style="padding:8px 0;border-bottom:1px solid #e6e1d7"><b>${m.date||''}</b><br>${['weight','waist','abdomen','hips','thigh','arm'].filter(k=>m[k]).map(k=>({weight:'Peso',waist:'Vita',abdomen:'Addome',hips:'Fianchi',thigh:'Coscia',arm:'Braccio'}[k])+': '+m[k]+(k==='weight'?' kg':' cm')).join(' · ')}</div>`).join('')}
 function exportData(){const blob=new Blob([JSON.stringify(data,null,2)],{type:'application/json'});const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='my-evolution-dati.json';a.click();URL.revokeObjectURL(a.href)}
-updateWater();renderHistory();
+updateWater();renderHistory();renderShopping();
 </script>
 </body></html>
